@@ -1,1 +1,1 @@
-[Useful Links](Useful Links)
+[[Useful Links|Useful Links]]
