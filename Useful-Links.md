@@ -3,3 +3,6 @@
 
 # Digital Modes
 * [VARAC](https://www.varac-hamradio.com/)
+
+# Amplifiers
+* (https://github.com/RodNewHampshire/MRF101-150W-HF-Broadband-Amplifier)
