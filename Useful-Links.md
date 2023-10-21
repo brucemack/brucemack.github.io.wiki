@@ -1,1 +1,1 @@
-[Quadrature Signals: Complex But Not Compliated](https://www.ieee.li/pdf/essay/quadrature_signals.pdf)
+[Quadrature Signals Complex But Not Complicated](https://www.ieee.li/pdf/essay/quadrature_signals.pdf)
