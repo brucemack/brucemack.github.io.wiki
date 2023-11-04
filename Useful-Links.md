@@ -1,6 +1,7 @@
 # DSP
 * Article: [Quadrature Signals Complex But Not Complicated](https://www.ieee.li/pdf/essay/quadrature_signals.pdf)
 * Article: [IQ Signals Neither Complex Nor Complicated](https://wirelesspi.com/i-q-signals-101-neither-complex-nor-complicated/)
+* [FFT rounding/scaling article|https://www.mmsp.ece.mcgill.ca/Documents/Reports/1985/KabalR1985.pdf]
 
 # Digital Modes
 * [VARAC](https://www.varac-hamradio.com/)
