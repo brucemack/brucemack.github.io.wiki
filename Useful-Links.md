@@ -8,3 +8,6 @@
 
 # Amplifiers
 * (https://github.com/RodNewHampshire/MRF101-150W-HF-Broadband-Amplifier)
+
+# Other
+* [Guide to CMake](https://cliutils.gitlab.io/modern-cmake/modern-cmake.pdf)
