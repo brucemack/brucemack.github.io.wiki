@@ -15,4 +15,5 @@
 # LCD Module
 * [Datasheet for the IC2 to parallel converter](https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf)
 * [Converter chip on DigiKey](https://www.digikey.com/en/products/detail/nxp-usa-inc/PCF8574T-3-512/735690)
+* [Datasheet for the LCD driver chip - HD44780](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
 * [Library that demonstrates use of module + I2C converter](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library)
