@@ -11,3 +11,7 @@
 
 # Other
 * [Guide to CMake](https://cliutils.gitlab.io/modern-cmake/modern-cmake.pdf)
+
+# LCD Module
+* [Datasheet for the IC2 to parallel converter](https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf)
+* [Library that demonstrates use of module + I2C converter](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library)
